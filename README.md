@@ -17,7 +17,7 @@ Visualizing_reality/
 
 | Notebook | Topic | Data source(s) |
 |----------|-------|----------------|
-| _coming soon_ | | |
+| Historical_GDP.ipynb | GDP per capita, total GDP and population of G7 and BRICS countries over time | Maddison Project Database 2023 |
 
 ## Data sources
 
